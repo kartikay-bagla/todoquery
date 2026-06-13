@@ -1,0 +1,3 @@
+(A) 2026-06-13 Call Bob @phone +Personal due:2026-06-14 tag:errand
+(B) 2026-06-12 Write report @work +Job due:2026-06-20 status:open
+Read book +Personal status:open
